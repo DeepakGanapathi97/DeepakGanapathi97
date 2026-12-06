@@ -9,28 +9,24 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer 3** at **[Imaginnovate Techsolutions](https://imaginnovate.com)**, Visakhapatnam — where I've grown from intern to my current role over **4 years**. I design solutions, build, and deploy scalable applications end-to-end.
+I'm a **Software Engineer 3** at **[Imaginnovate Techsolutions](https://imaginnovate.com)**, Visakhapatnam, where I've grown from intern to SE3 over **4 years**. I design, build, and deploy full-stack applications with **Java & Spring Boot** and **Angular**, and ship open-source **AI agent skills** that anyone can install and use right away.
 
-My work spans backend engineering with **Java & Spring Boot**, frontend development with **Angular**, and building **AI-powered skills and agents** that ship as real, public tools — not just internal scripts.
-
-- 🏢 Currently **Software Engineer 3** @ Imaginnovate
-- 📈 Grew from Intern → SE1 → SE2 → SE3 at the same company
-- 🤖 Building **AI agents & automation tools**, published and installable by anyone
-- 🌐 Full-stack: **Spring Boot** backends + **Angular** frontends
-- 🧠 Active learner — always picking up what's next
+- 🏢 **Software Engineer 3** @ Imaginnovate (Intern → SE1 → SE2 → SE3)
+- 🤖 Building public **AI agent skills and automation tools**
+- 🌐 Backend & Full-Stack: **Java, Spring Boot, Angular, TypeScript**
 - 🎯 Open to **Backend / Full-Stack Java Engineer** roles (On-site · Hybrid · Remote)
 
 ---
 
 ## 🚀 Featured Projects
 
-### [`introvert`](https://github.com/DeepakGanapathi97/introvert) — always-on output compression & passive voice matching
+### [`introvert`](https://github.com/DeepakGanapathi97/introvert) — minimal AI responses that sound like you
 
-An always-on, output-first skill for AI coding and work agents (now combining token efficiency with `write-like-me`'s human-voice and dialect preservation). Cuts output tokens at maximum grammatical compression, strips AI-writing clichés, repairs spoken dictation typos, and passively matches your natural vocabulary, contractions, and regional English (including Indian English) via a compact local profile — while keeping code, paths, commands, and safety warnings intact. Installs for Claude Code, Cursor, Codex CLI, Gemini CLI, and Antigravity.
+An always-on skill for AI coding agents that cuts reply bloat down to complete sentences with proper grammar. It picks up your tone, word choices, and regional phrasing (such as Indian English) straight from your prompts, auto-updates a tiny local profile (`~/.introvert/voice-profile.md`), strips AI clichés, and keeps code, paths, and safety checks intact. Installs for Claude Code, Cursor, Codex CLI, Gemini CLI, and Antigravity.
 
 - 📦 `npx introvert-skill` · [npm package](https://www.npmjs.com/package/introvert-skill)
 - 🌐 `npx skills add DeepakGanapathi97/introvert` · listed on [skills.sh](https://skills.sh/deepakganapathi97/introvert/introvert)
-- ✅ Verified with parallel live A/B runs (49.1% overall word reduction including yield cases, 66.7%–73.5% on direct engineering Q&A), installer/hook tests, and cross-host compatibility checks
+- ✅ Verified in parallel A/B runs (49.1% fewer words overall across coding and safety prompts, 66.7%–73.5% fewer on direct Q&A), 15 installer/hook tests, and cross-host checks
 - 🔓 MIT licensed, open source
 
 ---
