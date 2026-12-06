@@ -24,22 +24,13 @@ My work spans backend engineering with **Java & Spring Boot**, frontend developm
 
 ## 🚀 Featured Projects
 
-### [`introvert`](https://github.com/DeepakGanapathi97/introvert) — token-efficient AI agent skill
+### [`introvert`](https://github.com/DeepakGanapathi97/introvert) — always-on output compression & passive voice matching
 
-A published, npm-installable skill for AI coding agents that cuts output tokens by up to 75% — measured on live model output, not estimated — while keeping every sentence grammatically complete. Installs for Claude Code, Cursor, Codex CLI, and Gemini CLI.
+An always-on, output-first skill for AI coding and work agents (now combining token efficiency with `write-like-me`'s human-voice and dialect preservation). Cuts output tokens at maximum grammatical compression, strips AI-writing clichés, repairs spoken dictation typos, and passively matches your natural vocabulary, contractions, and regional English (including Indian English) via a compact local profile — while keeping code, paths, commands, and safety warnings intact. Installs for Claude Code, Cursor, Codex CLI, Gemini CLI, and Antigravity.
 
 - 📦 `npx introvert-skill` · [npm package](https://www.npmjs.com/package/introvert-skill)
 - 🌐 `npx skills add DeepakGanapathi97/introvert` · listed on [skills.sh](https://skills.sh/deepakganapathi97/introvert/introvert)
-- ✅ Backed by an automated live-model eval suite with grammar, vocabulary, and information-parity gates
-- 🔓 MIT licensed, open source
-
-### [`write-like-me`](https://github.com/DeepakGanapathi97/write-like-me) — human-voice writing skill for AI agents
-
-A published, npm-installable skill for AI coding agents that strips AI-writing tells (per Wikipedia's *Signs of AI Writing*) out of drafted prose and matches the user's own voice from a few writing samples — including preserving dialect (e.g. Indian English constructions like "revert," "kindly do the needful") that models otherwise flatten toward generic English. Installs for Claude Code, Cursor, Codex CLI, and Gemini CLI.
-
-- 📦 `npx write-like-me` · [npm package](https://www.npmjs.com/package/write-like-me)
-- 🌐 `npx skills add DeepakGanapathi97/write-like-me`
-- ✅ Validated with the skill-creator eval framework: 100% vs. 62% pass rate against a no-skill baseline
+- ✅ Verified with parallel live A/B runs (49.1% overall word reduction including yield cases, 66.7%–73.5% on direct engineering Q&A), installer/hook tests, and cross-host compatibility checks
 - 🔓 MIT licensed, open source
 
 ---
